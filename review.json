@@ -1,0 +1,57 @@
+{
+  "calls": 5,
+  "rows": [
+    {
+      "file": "hybrid.md",
+      "sha256": "98569d3eaf02d8964a696ca92de8938e5b6e6c3198044e7cb02f539eba56dae0",
+      "topic": "Method",
+      "status": "selected",
+      "attempts": 1,
+      "line": 4,
+      "text": "Merge lexical and embedding rankings."
+    },
+    {
+      "file": "hybrid.md",
+      "sha256": "98569d3eaf02d8964a696ca92de8938e5b6e6c3198044e7cb02f539eba56dae0",
+      "topic": "Evaluation",
+      "status": "selected",
+      "attempts": 1,
+      "line": 7,
+      "text": "Compare retrieval with and without the embedding index."
+    },
+    {
+      "file": "hybrid.md",
+      "sha256": "98569d3eaf02d8964a696ca92de8938e5b6e6c3198044e7cb02f539eba56dae0",
+      "topic": "Limitations",
+      "status": "missing",
+      "attempts": 0
+    },
+    {
+      "file": "lexical.md",
+      "sha256": "0a4a687cd585692cd1a53e3bc131d7c0a2765e74d32f7e03c2807d3f80d7aa54",
+      "topic": "Method",
+      "status": "selected",
+      "attempts": 1,
+      "line": 4,
+      "text": "Rank passages by token overlap."
+    },
+    {
+      "file": "lexical.md",
+      "sha256": "0a4a687cd585692cd1a53e3bc131d7c0a2765e74d32f7e03c2807d3f80d7aa54",
+      "topic": "Evaluation",
+      "status": "selected",
+      "attempts": 1,
+      "line": 7,
+      "text": "Measure first-hit rank on short queries."
+    },
+    {
+      "file": "lexical.md",
+      "sha256": "0a4a687cd585692cd1a53e3bc131d7c0a2765e74d32f7e03c2807d3f80d7aa54",
+      "topic": "Limitations",
+      "status": "selected",
+      "attempts": 1,
+      "line": 10,
+      "text": "Queries and sources may use different vocabulary."
+    }
+  ]
+}
